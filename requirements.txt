@@ -1,0 +1,6 @@
+# Python 3.12; the versions with which output/ was generated (the stored simulations used the same numpy and scipy)
+numpy==2.5.1
+scipy==1.18.0
+pandas==3.1.2
+matplotlib==3.11.2
+joblib==1.6.0
